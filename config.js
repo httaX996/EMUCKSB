@@ -14,7 +14,7 @@ module.exports = {
     // "pair" → pairing code (needs PAIR_NUMBER, or you will be asked in terminal)
     CONNECT_MODE: (process.env.CONNECT_MODE || 'qr').toLowerCase(),
     PAIR_NUMBER: process.env.PAIR_NUMBER || '',      // e.g. 94712345678
-    SESSION_ID: process.env.SESSION_ID || 'RN0UgToJ#ukAIEq4AUssPgZ0sqBsIno50t3XTj__66Fnp3v_VXDw',        // optional MEGA session (file id#key)
+    SESSION_ID: process.env.SESSION_ID || 'uF5FQTwA#V8rFBoNZDqABUFVfqWDptKR8Ws1r6fsf2vOGSzxirT0',        // optional MEGA session (file id#key)
 
     // ── Behaviour ─────────────────────────────────────────────
     MODE: process.env.MODE || 'public',              // public | private | groups | inbox
