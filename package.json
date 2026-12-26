@@ -34,8 +34,8 @@
     "util": "0.12.5",
     "ffmpeg": "1.1.3",
     "ffmpeg-static": "5.3.0",
-    "ytdl-lite": "^1.0.0",
-    "@vihangayt_npm/moviebox-scraper": "^1.0.0"
+    "ytdl-lite": "1.0.1",
+    "@vihangayt_npm/moviebox-scraper": "1.0.1"
   },
   "engines": {
     "node": ">=22.12.0"
